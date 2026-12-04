@@ -6,7 +6,7 @@ I'm a 2nd-year **Software Development Student** based in **Tétouan, Morocco**, 
 - 💻 Building: Desktop management systems & Full-Stack web apps
 - 🌐 Background: Prior hands-on experience in **WordPress**, **Elementor**, and **SEO**
 - 📫 Reach me at: **abdochaho4@gmail.com** 
-- 🔗 Connect on LinkedIn: **[LinkedIn](https://www.linkedin.com/in/abdo-chahoual-201579320/)** 
+- 🔗 Connect on LinkedIn: **[LinkedIn](https://www.linkedin.com/in/abdelmalik-chehouale)** 
 
 ---
 
